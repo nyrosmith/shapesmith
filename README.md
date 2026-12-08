@@ -47,7 +47,7 @@ Many small maker projects start with "I just need a…": a cookie cutter in the 
 3. Type your text or drop in an image and adjust the size.
 4. Click **Herunterladen** (download) to get a 3MF/STL for your slicer or an SVG for the laser.
 
-**Offline use:** shapesmith is a single, self-contained HTML file. Save the page with `Ctrl+S` as *Webpage, HTML only* (or build it yourself, see [Development](docs/development.md)) and open the saved file in your browser any time, no internet needed.
+**Offline use:** shapesmith is a single, self-contained HTML file. Download `shapesmith-<version>.html` from the [latest release](https://github.com/nyrosmith/shapesmith/releases/latest) and open it in your browser, no internet needed.
 
 ## Documentation
 
