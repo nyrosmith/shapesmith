@@ -1,0 +1,32 @@
+{
+  "carmen": {
+    "text": "Carmen",
+    "font": "pacifico",
+    "baseline": 421
+  },
+  "manfred": {
+    "text": "Manfred",
+    "font": "pacifico",
+    "baseline": 466
+  },
+  "ampersand": {
+    "text": "&",
+    "font": "playfair-display-bold",
+    "baseline": 361
+  },
+  "juergen": {
+    "text": "Jürgen",
+    "font": "pacifico",
+    "baseline": 421
+  },
+  "anna": {
+    "text": "Anna",
+    "font": "pacifico",
+    "baseline": 421
+  },
+  "lisa-cookie": {
+    "text": "Lisa",
+    "font": "cookie",
+    "baseline": 293
+  }
+}

@@ -1,0 +1,1377 @@
+{
+ "pacifico-00": {
+  "font": "pacifico",
+  "text": "ab",
+  "baseline": 466
+ },
+ "pacifico-01": {
+  "font": "pacifico",
+  "text": "bc",
+  "baseline": 466
+ },
+ "pacifico-02": {
+  "font": "pacifico",
+  "text": "cd",
+  "baseline": 466
+ },
+ "pacifico-03": {
+  "font": "pacifico",
+  "text": "de",
+  "baseline": 466
+ },
+ "pacifico-04": {
+  "font": "pacifico",
+  "text": "ef",
+  "baseline": 466
+ },
+ "pacifico-05": {
+  "font": "pacifico",
+  "text": "fg",
+  "baseline": 466
+ },
+ "pacifico-06": {
+  "font": "pacifico",
+  "text": "gh",
+  "baseline": 466
+ },
+ "pacifico-07": {
+  "font": "pacifico",
+  "text": "hi",
+  "baseline": 466
+ },
+ "pacifico-08": {
+  "font": "pacifico",
+  "text": "ij",
+  "baseline": 346
+ },
+ "pacifico-09": {
+  "font": "pacifico",
+  "text": "jk",
+  "baseline": 466
+ },
+ "pacifico-10": {
+  "font": "pacifico",
+  "text": "kl",
+  "baseline": 466
+ },
+ "pacifico-11": {
+  "font": "pacifico",
+  "text": "lm",
+  "baseline": 466
+ },
+ "pacifico-12": {
+  "font": "pacifico",
+  "text": "mn",
+  "baseline": 233
+ },
+ "pacifico-13": {
+  "font": "pacifico",
+  "text": "no",
+  "baseline": 233
+ },
+ "pacifico-14": {
+  "font": "pacifico",
+  "text": "op",
+  "baseline": 241
+ },
+ "pacifico-15": {
+  "font": "pacifico",
+  "text": "pq",
+  "baseline": 256
+ },
+ "pacifico-16": {
+  "font": "pacifico",
+  "text": "qr",
+  "baseline": 256
+ },
+ "pacifico-17": {
+  "font": "pacifico",
+  "text": "rs",
+  "baseline": 241
+ },
+ "pacifico-18": {
+  "font": "pacifico",
+  "text": "st",
+  "baseline": 428
+ },
+ "pacifico-19": {
+  "font": "pacifico",
+  "text": "tu",
+  "baseline": 428
+ },
+ "pacifico-20": {
+  "font": "pacifico",
+  "text": "uv",
+  "baseline": 233
+ },
+ "pacifico-21": {
+  "font": "pacifico",
+  "text": "vw",
+  "baseline": 233
+ },
+ "pacifico-22": {
+  "font": "pacifico",
+  "text": "wx",
+  "baseline": 241
+ },
+ "pacifico-23": {
+  "font": "pacifico",
+  "text": "xy",
+  "baseline": 241
+ },
+ "pacifico-24": {
+  "font": "pacifico",
+  "text": "yz",
+  "baseline": 241
+ },
+ "pacifico-25": {
+  "font": "pacifico",
+  "text": "äöüßij",
+  "baseline": 383
+ },
+ "pacifico-26": {
+  "font": "pacifico",
+  "text": "Aa",
+  "baseline": 421
+ },
+ "pacifico-27": {
+  "font": "pacifico",
+  "text": "Ba",
+  "baseline": 428
+ },
+ "pacifico-28": {
+  "font": "pacifico",
+  "text": "Ca",
+  "baseline": 421
+ },
+ "pacifico-29": {
+  "font": "pacifico",
+  "text": "Da",
+  "baseline": 428
+ },
+ "pacifico-30": {
+  "font": "pacifico",
+  "text": "Ea",
+  "baseline": 421
+ },
+ "pacifico-31": {
+  "font": "pacifico",
+  "text": "Fa",
+  "baseline": 421
+ },
+ "pacifico-32": {
+  "font": "pacifico",
+  "text": "Ga",
+  "baseline": 421
+ },
+ "pacifico-33": {
+  "font": "pacifico",
+  "text": "Ha",
+  "baseline": 436
+ },
+ "pacifico-34": {
+  "font": "pacifico",
+  "text": "Ia",
+  "baseline": 413
+ },
+ "pacifico-35": {
+  "font": "pacifico",
+  "text": "Ja",
+  "baseline": 421
+ },
+ "pacifico-36": {
+  "font": "pacifico",
+  "text": "Ka",
+  "baseline": 421
+ },
+ "pacifico-37": {
+  "font": "pacifico",
+  "text": "La",
+  "baseline": 421
+ },
+ "pacifico-38": {
+  "font": "pacifico",
+  "text": "Ma",
+  "baseline": 421
+ },
+ "pacifico-39": {
+  "font": "pacifico",
+  "text": "Na",
+  "baseline": 421
+ },
+ "pacifico-40": {
+  "font": "pacifico",
+  "text": "Oa",
+  "baseline": 421
+ },
+ "pacifico-41": {
+  "font": "pacifico",
+  "text": "Pa",
+  "baseline": 421
+ },
+ "pacifico-42": {
+  "font": "pacifico",
+  "text": "Qa",
+  "baseline": 421
+ },
+ "pacifico-43": {
+  "font": "pacifico",
+  "text": "Ra",
+  "baseline": 421
+ },
+ "pacifico-44": {
+  "font": "pacifico",
+  "text": "Sa",
+  "baseline": 421
+ },
+ "pacifico-45": {
+  "font": "pacifico",
+  "text": "Ta",
+  "baseline": 421
+ },
+ "pacifico-46": {
+  "font": "pacifico",
+  "text": "Ua",
+  "baseline": 421
+ },
+ "pacifico-47": {
+  "font": "pacifico",
+  "text": "Va",
+  "baseline": 428
+ },
+ "pacifico-48": {
+  "font": "pacifico",
+  "text": "Wa",
+  "baseline": 428
+ },
+ "pacifico-49": {
+  "font": "pacifico",
+  "text": "Xa",
+  "baseline": 421
+ },
+ "pacifico-50": {
+  "font": "pacifico",
+  "text": "Ya",
+  "baseline": 421
+ },
+ "pacifico-51": {
+  "font": "pacifico",
+  "text": "Za",
+  "baseline": 421
+ },
+ "pacifico-52": {
+  "font": "pacifico",
+  "text": "Äa",
+  "baseline": 526
+ },
+ "pacifico-53": {
+  "font": "pacifico",
+  "text": "Öa",
+  "baseline": 526
+ },
+ "pacifico-54": {
+  "font": "pacifico",
+  "text": "Üa",
+  "baseline": 526
+ },
+ "leckerli-00": {
+  "font": "leckerli",
+  "text": "ab",
+  "baseline": 368
+ },
+ "leckerli-01": {
+  "font": "leckerli",
+  "text": "bc",
+  "baseline": 368
+ },
+ "leckerli-02": {
+  "font": "leckerli",
+  "text": "cd",
+  "baseline": 368
+ },
+ "leckerli-03": {
+  "font": "leckerli",
+  "text": "de",
+  "baseline": 368
+ },
+ "leckerli-04": {
+  "font": "leckerli",
+  "text": "ef",
+  "baseline": 368
+ },
+ "leckerli-05": {
+  "font": "leckerli",
+  "text": "fg",
+  "baseline": 368
+ },
+ "leckerli-06": {
+  "font": "leckerli",
+  "text": "gh",
+  "baseline": 368
+ },
+ "leckerli-07": {
+  "font": "leckerli",
+  "text": "hi",
+  "baseline": 398
+ },
+ "leckerli-08": {
+  "font": "leckerli",
+  "text": "ij",
+  "baseline": 398
+ },
+ "leckerli-09": {
+  "font": "leckerli",
+  "text": "jk",
+  "baseline": 391
+ },
+ "leckerli-10": {
+  "font": "leckerli",
+  "text": "kl",
+  "baseline": 368
+ },
+ "leckerli-11": {
+  "font": "leckerli",
+  "text": "lm",
+  "baseline": 368
+ },
+ "leckerli-12": {
+  "font": "leckerli",
+  "text": "mn",
+  "baseline": 248
+ },
+ "leckerli-13": {
+  "font": "leckerli",
+  "text": "no",
+  "baseline": 248
+ },
+ "leckerli-14": {
+  "font": "leckerli",
+  "text": "op",
+  "baseline": 248
+ },
+ "leckerli-15": {
+  "font": "leckerli",
+  "text": "pq",
+  "baseline": 248
+ },
+ "leckerli-16": {
+  "font": "leckerli",
+  "text": "qr",
+  "baseline": 256
+ },
+ "leckerli-17": {
+  "font": "leckerli",
+  "text": "rs",
+  "baseline": 256
+ },
+ "leckerli-18": {
+  "font": "leckerli",
+  "text": "st",
+  "baseline": 316
+ },
+ "leckerli-19": {
+  "font": "leckerli",
+  "text": "tu",
+  "baseline": 316
+ },
+ "leckerli-20": {
+  "font": "leckerli",
+  "text": "uv",
+  "baseline": 248
+ },
+ "leckerli-21": {
+  "font": "leckerli",
+  "text": "vw",
+  "baseline": 248
+ },
+ "leckerli-22": {
+  "font": "leckerli",
+  "text": "wx",
+  "baseline": 248
+ },
+ "leckerli-23": {
+  "font": "leckerli",
+  "text": "xy",
+  "baseline": 248
+ },
+ "leckerli-24": {
+  "font": "leckerli",
+  "text": "yz",
+  "baseline": 248
+ },
+ "leckerli-25": {
+  "font": "leckerli",
+  "text": "äöüßij",
+  "baseline": 398
+ },
+ "leckerli-26": {
+  "font": "leckerli",
+  "text": "Aa",
+  "baseline": 376
+ },
+ "leckerli-27": {
+  "font": "leckerli",
+  "text": "Ba",
+  "baseline": 376
+ },
+ "leckerli-28": {
+  "font": "leckerli",
+  "text": "Ca",
+  "baseline": 376
+ },
+ "leckerli-29": {
+  "font": "leckerli",
+  "text": "Da",
+  "baseline": 376
+ },
+ "leckerli-30": {
+  "font": "leckerli",
+  "text": "Ea",
+  "baseline": 383
+ },
+ "leckerli-31": {
+  "font": "leckerli",
+  "text": "Fa",
+  "baseline": 368
+ },
+ "leckerli-32": {
+  "font": "leckerli",
+  "text": "Ga",
+  "baseline": 376
+ },
+ "leckerli-33": {
+  "font": "leckerli",
+  "text": "Ha",
+  "baseline": 368
+ },
+ "leckerli-34": {
+  "font": "leckerli",
+  "text": "Ia",
+  "baseline": 376
+ },
+ "leckerli-35": {
+  "font": "leckerli",
+  "text": "Ja",
+  "baseline": 361
+ },
+ "leckerli-36": {
+  "font": "leckerli",
+  "text": "Ka",
+  "baseline": 376
+ },
+ "leckerli-37": {
+  "font": "leckerli",
+  "text": "La",
+  "baseline": 376
+ },
+ "leckerli-38": {
+  "font": "leckerli",
+  "text": "Ma",
+  "baseline": 376
+ },
+ "leckerli-39": {
+  "font": "leckerli",
+  "text": "Na",
+  "baseline": 376
+ },
+ "leckerli-40": {
+  "font": "leckerli",
+  "text": "Oa",
+  "baseline": 376
+ },
+ "leckerli-41": {
+  "font": "leckerli",
+  "text": "Pa",
+  "baseline": 376
+ },
+ "leckerli-42": {
+  "font": "leckerli",
+  "text": "Qa",
+  "baseline": 376
+ },
+ "leckerli-43": {
+  "font": "leckerli",
+  "text": "Ra",
+  "baseline": 376
+ },
+ "leckerli-44": {
+  "font": "leckerli",
+  "text": "Sa",
+  "baseline": 376
+ },
+ "leckerli-45": {
+  "font": "leckerli",
+  "text": "Ta",
+  "baseline": 368
+ },
+ "leckerli-46": {
+  "font": "leckerli",
+  "text": "Ua",
+  "baseline": 376
+ },
+ "leckerli-47": {
+  "font": "leckerli",
+  "text": "Va",
+  "baseline": 376
+ },
+ "leckerli-48": {
+  "font": "leckerli",
+  "text": "Wa",
+  "baseline": 376
+ },
+ "leckerli-49": {
+  "font": "leckerli",
+  "text": "Xa",
+  "baseline": 376
+ },
+ "leckerli-50": {
+  "font": "leckerli",
+  "text": "Ya",
+  "baseline": 368
+ },
+ "leckerli-51": {
+  "font": "leckerli",
+  "text": "Za",
+  "baseline": 361
+ },
+ "leckerli-52": {
+  "font": "leckerli",
+  "text": "Äa",
+  "baseline": 496
+ },
+ "leckerli-53": {
+  "font": "leckerli",
+  "text": "Öa",
+  "baseline": 496
+ },
+ "leckerli-54": {
+  "font": "leckerli",
+  "text": "Üa",
+  "baseline": 496
+ },
+ "norican-00": {
+  "font": "norican",
+  "text": "ab",
+  "baseline": 383
+ },
+ "norican-01": {
+  "font": "norican",
+  "text": "bc",
+  "baseline": 383
+ },
+ "norican-02": {
+  "font": "norican",
+  "text": "cd",
+  "baseline": 353
+ },
+ "norican-03": {
+  "font": "norican",
+  "text": "de",
+  "baseline": 353
+ },
+ "norican-04": {
+  "font": "norican",
+  "text": "ef",
+  "baseline": 353
+ },
+ "norican-05": {
+  "font": "norican",
+  "text": "fg",
+  "baseline": 353
+ },
+ "norican-06": {
+  "font": "norican",
+  "text": "gh",
+  "baseline": 353
+ },
+ "norican-07": {
+  "font": "norican",
+  "text": "hi",
+  "baseline": 353
+ },
+ "norican-08": {
+  "font": "norican",
+  "text": "ij",
+  "baseline": 308
+ },
+ "norican-09": {
+  "font": "norican",
+  "text": "jk",
+  "baseline": 353
+ },
+ "norican-10": {
+  "font": "norican",
+  "text": "kl",
+  "baseline": 368
+ },
+ "norican-11": {
+  "font": "norican",
+  "text": "lm",
+  "baseline": 368
+ },
+ "norican-12": {
+  "font": "norican",
+  "text": "mn",
+  "baseline": 211
+ },
+ "norican-13": {
+  "font": "norican",
+  "text": "no",
+  "baseline": 211
+ },
+ "norican-14": {
+  "font": "norican",
+  "text": "op",
+  "baseline": 211
+ },
+ "norican-15": {
+  "font": "norican",
+  "text": "pq",
+  "baseline": 211
+ },
+ "norican-16": {
+  "font": "norican",
+  "text": "qr",
+  "baseline": 233
+ },
+ "norican-17": {
+  "font": "norican",
+  "text": "rs",
+  "baseline": 233
+ },
+ "norican-18": {
+  "font": "norican",
+  "text": "st",
+  "baseline": 301
+ },
+ "norican-19": {
+  "font": "norican",
+  "text": "tu",
+  "baseline": 301
+ },
+ "norican-20": {
+  "font": "norican",
+  "text": "uv",
+  "baseline": 211
+ },
+ "norican-21": {
+  "font": "norican",
+  "text": "vw",
+  "baseline": 211
+ },
+ "norican-22": {
+  "font": "norican",
+  "text": "wx",
+  "baseline": 211
+ },
+ "norican-23": {
+  "font": "norican",
+  "text": "xy",
+  "baseline": 211
+ },
+ "norican-24": {
+  "font": "norican",
+  "text": "yz",
+  "baseline": 233
+ },
+ "norican-25": {
+  "font": "norican",
+  "text": "äöüßij",
+  "baseline": 368
+ },
+ "norican-26": {
+  "font": "norican",
+  "text": "Aa",
+  "baseline": 368
+ },
+ "norican-27": {
+  "font": "norican",
+  "text": "Ba",
+  "baseline": 368
+ },
+ "norican-28": {
+  "font": "norican",
+  "text": "Ca",
+  "baseline": 368
+ },
+ "norican-29": {
+  "font": "norican",
+  "text": "Da",
+  "baseline": 368
+ },
+ "norican-30": {
+  "font": "norican",
+  "text": "Ea",
+  "baseline": 368
+ },
+ "norican-31": {
+  "font": "norican",
+  "text": "Fa",
+  "baseline": 368
+ },
+ "norican-32": {
+  "font": "norican",
+  "text": "Ga",
+  "baseline": 368
+ },
+ "norican-33": {
+  "font": "norican",
+  "text": "Ha",
+  "baseline": 368
+ },
+ "norican-34": {
+  "font": "norican",
+  "text": "Ia",
+  "baseline": 368
+ },
+ "norican-35": {
+  "font": "norican",
+  "text": "Ja",
+  "baseline": 368
+ },
+ "norican-36": {
+  "font": "norican",
+  "text": "Ka",
+  "baseline": 368
+ },
+ "norican-37": {
+  "font": "norican",
+  "text": "La",
+  "baseline": 368
+ },
+ "norican-38": {
+  "font": "norican",
+  "text": "Ma",
+  "baseline": 383
+ },
+ "norican-39": {
+  "font": "norican",
+  "text": "Na",
+  "baseline": 368
+ },
+ "norican-40": {
+  "font": "norican",
+  "text": "Oa",
+  "baseline": 368
+ },
+ "norican-41": {
+  "font": "norican",
+  "text": "Pa",
+  "baseline": 368
+ },
+ "norican-42": {
+  "font": "norican",
+  "text": "Qa",
+  "baseline": 368
+ },
+ "norican-43": {
+  "font": "norican",
+  "text": "Ra",
+  "baseline": 368
+ },
+ "norican-44": {
+  "font": "norican",
+  "text": "Sa",
+  "baseline": 368
+ },
+ "norican-45": {
+  "font": "norican",
+  "text": "Ta",
+  "baseline": 368
+ },
+ "norican-46": {
+  "font": "norican",
+  "text": "Ua",
+  "baseline": 368
+ },
+ "norican-47": {
+  "font": "norican",
+  "text": "Va",
+  "baseline": 368
+ },
+ "norican-48": {
+  "font": "norican",
+  "text": "Wa",
+  "baseline": 368
+ },
+ "norican-49": {
+  "font": "norican",
+  "text": "Xa",
+  "baseline": 368
+ },
+ "norican-50": {
+  "font": "norican",
+  "text": "Ya",
+  "baseline": 368
+ },
+ "norican-51": {
+  "font": "norican",
+  "text": "Za",
+  "baseline": 368
+ },
+ "norican-52": {
+  "font": "norican",
+  "text": "Äa",
+  "baseline": 458
+ },
+ "norican-53": {
+  "font": "norican",
+  "text": "Öa",
+  "baseline": 458
+ },
+ "norican-54": {
+  "font": "norican",
+  "text": "Üa",
+  "baseline": 458
+ },
+ "dancing-00": {
+  "font": "dancing",
+  "text": "ab",
+  "baseline": 353
+ },
+ "dancing-01": {
+  "font": "dancing",
+  "text": "bc",
+  "baseline": 353
+ },
+ "dancing-02": {
+  "font": "dancing",
+  "text": "cd",
+  "baseline": 361
+ },
+ "dancing-03": {
+  "font": "dancing",
+  "text": "de",
+  "baseline": 361
+ },
+ "dancing-04": {
+  "font": "dancing",
+  "text": "ef",
+  "baseline": 361
+ },
+ "dancing-05": {
+  "font": "dancing",
+  "text": "fg",
+  "baseline": 361
+ },
+ "dancing-06": {
+  "font": "dancing",
+  "text": "gh",
+  "baseline": 353
+ },
+ "dancing-07": {
+  "font": "dancing",
+  "text": "hi",
+  "baseline": 353
+ },
+ "dancing-08": {
+  "font": "dancing",
+  "text": "ij",
+  "baseline": 263
+ },
+ "dancing-09": {
+  "font": "dancing",
+  "text": "jk",
+  "baseline": 353
+ },
+ "dancing-10": {
+  "font": "dancing",
+  "text": "kl",
+  "baseline": 361
+ },
+ "dancing-11": {
+  "font": "dancing",
+  "text": "lm",
+  "baseline": 361
+ },
+ "dancing-12": {
+  "font": "dancing",
+  "text": "mn",
+  "baseline": 173
+ },
+ "dancing-13": {
+  "font": "dancing",
+  "text": "no",
+  "baseline": 181
+ },
+ "dancing-14": {
+  "font": "dancing",
+  "text": "op",
+  "baseline": 188
+ },
+ "dancing-15": {
+  "font": "dancing",
+  "text": "pq",
+  "baseline": 188
+ },
+ "dancing-16": {
+  "font": "dancing",
+  "text": "qr",
+  "baseline": 211
+ },
+ "dancing-17": {
+  "font": "dancing",
+  "text": "rs",
+  "baseline": 211
+ },
+ "dancing-18": {
+  "font": "dancing",
+  "text": "st",
+  "baseline": 301
+ },
+ "dancing-19": {
+  "font": "dancing",
+  "text": "tu",
+  "baseline": 301
+ },
+ "dancing-20": {
+  "font": "dancing",
+  "text": "uv",
+  "baseline": 173
+ },
+ "dancing-21": {
+  "font": "dancing",
+  "text": "vw",
+  "baseline": 173
+ },
+ "dancing-22": {
+  "font": "dancing",
+  "text": "wx",
+  "baseline": 173
+ },
+ "dancing-23": {
+  "font": "dancing",
+  "text": "xy",
+  "baseline": 173
+ },
+ "dancing-24": {
+  "font": "dancing",
+  "text": "yz",
+  "baseline": 181
+ },
+ "dancing-25": {
+  "font": "dancing",
+  "text": "äöüßij",
+  "baseline": 361
+ },
+ "dancing-26": {
+  "font": "dancing",
+  "text": "Aa",
+  "baseline": 361
+ },
+ "dancing-27": {
+  "font": "dancing",
+  "text": "Ba",
+  "baseline": 361
+ },
+ "dancing-28": {
+  "font": "dancing",
+  "text": "Ca",
+  "baseline": 361
+ },
+ "dancing-29": {
+  "font": "dancing",
+  "text": "Da",
+  "baseline": 361
+ },
+ "dancing-30": {
+  "font": "dancing",
+  "text": "Ea",
+  "baseline": 361
+ },
+ "dancing-31": {
+  "font": "dancing",
+  "text": "Fa",
+  "baseline": 353
+ },
+ "dancing-32": {
+  "font": "dancing",
+  "text": "Ga",
+  "baseline": 361
+ },
+ "dancing-33": {
+  "font": "dancing",
+  "text": "Ha",
+  "baseline": 361
+ },
+ "dancing-34": {
+  "font": "dancing",
+  "text": "Ia",
+  "baseline": 361
+ },
+ "dancing-35": {
+  "font": "dancing",
+  "text": "Ja",
+  "baseline": 353
+ },
+ "dancing-36": {
+  "font": "dancing",
+  "text": "Ka",
+  "baseline": 361
+ },
+ "dancing-37": {
+  "font": "dancing",
+  "text": "La",
+  "baseline": 361
+ },
+ "dancing-38": {
+  "font": "dancing",
+  "text": "Ma",
+  "baseline": 361
+ },
+ "dancing-39": {
+  "font": "dancing",
+  "text": "Na",
+  "baseline": 361
+ },
+ "dancing-40": {
+  "font": "dancing",
+  "text": "Oa",
+  "baseline": 361
+ },
+ "dancing-41": {
+  "font": "dancing",
+  "text": "Pa",
+  "baseline": 361
+ },
+ "dancing-42": {
+  "font": "dancing",
+  "text": "Qa",
+  "baseline": 361
+ },
+ "dancing-43": {
+  "font": "dancing",
+  "text": "Ra",
+  "baseline": 361
+ },
+ "dancing-44": {
+  "font": "dancing",
+  "text": "Sa",
+  "baseline": 361
+ },
+ "dancing-45": {
+  "font": "dancing",
+  "text": "Ta",
+  "baseline": 361
+ },
+ "dancing-46": {
+  "font": "dancing",
+  "text": "Ua",
+  "baseline": 361
+ },
+ "dancing-47": {
+  "font": "dancing",
+  "text": "Va",
+  "baseline": 361
+ },
+ "dancing-48": {
+  "font": "dancing",
+  "text": "Wa",
+  "baseline": 361
+ },
+ "dancing-49": {
+  "font": "dancing",
+  "text": "Xa",
+  "baseline": 361
+ },
+ "dancing-50": {
+  "font": "dancing",
+  "text": "Ya",
+  "baseline": 361
+ },
+ "dancing-51": {
+  "font": "dancing",
+  "text": "Za",
+  "baseline": 361
+ },
+ "dancing-52": {
+  "font": "dancing",
+  "text": "Äa",
+  "baseline": 421
+ },
+ "dancing-53": {
+  "font": "dancing",
+  "text": "Öa",
+  "baseline": 421
+ },
+ "dancing-54": {
+  "font": "dancing",
+  "text": "Üa",
+  "baseline": 421
+ },
+ "cookie-00": {
+  "font": "cookie",
+  "text": "ab",
+  "baseline": 301
+ },
+ "cookie-01": {
+  "font": "cookie",
+  "text": "bc",
+  "baseline": 301
+ },
+ "cookie-02": {
+  "font": "cookie",
+  "text": "cd",
+  "baseline": 301
+ },
+ "cookie-03": {
+  "font": "cookie",
+  "text": "de",
+  "baseline": 301
+ },
+ "cookie-04": {
+  "font": "cookie",
+  "text": "ef",
+  "baseline": 308
+ },
+ "cookie-05": {
+  "font": "cookie",
+  "text": "fg",
+  "baseline": 308
+ },
+ "cookie-06": {
+  "font": "cookie",
+  "text": "gh",
+  "baseline": 301
+ },
+ "cookie-07": {
+  "font": "cookie",
+  "text": "hi",
+  "baseline": 301
+ },
+ "cookie-08": {
+  "font": "cookie",
+  "text": "ij",
+  "baseline": 271
+ },
+ "cookie-09": {
+  "font": "cookie",
+  "text": "jk",
+  "baseline": 301
+ },
+ "cookie-10": {
+  "font": "cookie",
+  "text": "kl",
+  "baseline": 301
+ },
+ "cookie-11": {
+  "font": "cookie",
+  "text": "lm",
+  "baseline": 301
+ },
+ "cookie-12": {
+  "font": "cookie",
+  "text": "mn",
+  "baseline": 188
+ },
+ "cookie-13": {
+  "font": "cookie",
+  "text": "no",
+  "baseline": 188
+ },
+ "cookie-14": {
+  "font": "cookie",
+  "text": "op",
+  "baseline": 188
+ },
+ "cookie-15": {
+  "font": "cookie",
+  "text": "pq",
+  "baseline": 188
+ },
+ "cookie-16": {
+  "font": "cookie",
+  "text": "qr",
+  "baseline": 188
+ },
+ "cookie-17": {
+  "font": "cookie",
+  "text": "rs",
+  "baseline": 196
+ },
+ "cookie-18": {
+  "font": "cookie",
+  "text": "st",
+  "baseline": 278
+ },
+ "cookie-19": {
+  "font": "cookie",
+  "text": "tu",
+  "baseline": 278
+ },
+ "cookie-20": {
+  "font": "cookie",
+  "text": "uv",
+  "baseline": 188
+ },
+ "cookie-21": {
+  "font": "cookie",
+  "text": "vw",
+  "baseline": 188
+ },
+ "cookie-22": {
+  "font": "cookie",
+  "text": "wx",
+  "baseline": 188
+ },
+ "cookie-23": {
+  "font": "cookie",
+  "text": "xy",
+  "baseline": 188
+ },
+ "cookie-24": {
+  "font": "cookie",
+  "text": "yz",
+  "baseline": 188
+ },
+ "cookie-25": {
+  "font": "cookie",
+  "text": "äöüßij",
+  "baseline": 301
+ },
+ "cookie-26": {
+  "font": "cookie",
+  "text": "Aa",
+  "baseline": 293
+ },
+ "cookie-27": {
+  "font": "cookie",
+  "text": "Ba",
+  "baseline": 308
+ },
+ "cookie-28": {
+  "font": "cookie",
+  "text": "Ca",
+  "baseline": 293
+ },
+ "cookie-29": {
+  "font": "cookie",
+  "text": "Da",
+  "baseline": 316
+ },
+ "cookie-30": {
+  "font": "cookie",
+  "text": "Ea",
+  "baseline": 301
+ },
+ "cookie-31": {
+  "font": "cookie",
+  "text": "Fa",
+  "baseline": 293
+ },
+ "cookie-32": {
+  "font": "cookie",
+  "text": "Ga",
+  "baseline": 293
+ },
+ "cookie-33": {
+  "font": "cookie",
+  "text": "Ha",
+  "baseline": 331
+ },
+ "cookie-34": {
+  "font": "cookie",
+  "text": "Ia",
+  "baseline": 308
+ },
+ "cookie-35": {
+  "font": "cookie",
+  "text": "Ja",
+  "baseline": 308
+ },
+ "cookie-36": {
+  "font": "cookie",
+  "text": "Ka",
+  "baseline": 308
+ },
+ "cookie-37": {
+  "font": "cookie",
+  "text": "La",
+  "baseline": 293
+ },
+ "cookie-38": {
+  "font": "cookie",
+  "text": "Ma",
+  "baseline": 331
+ },
+ "cookie-39": {
+  "font": "cookie",
+  "text": "Na",
+  "baseline": 301
+ },
+ "cookie-40": {
+  "font": "cookie",
+  "text": "Oa",
+  "baseline": 308
+ },
+ "cookie-41": {
+  "font": "cookie",
+  "text": "Pa",
+  "baseline": 316
+ },
+ "cookie-42": {
+  "font": "cookie",
+  "text": "Qa",
+  "baseline": 293
+ },
+ "cookie-43": {
+  "font": "cookie",
+  "text": "Ra",
+  "baseline": 316
+ },
+ "cookie-44": {
+  "font": "cookie",
+  "text": "Sa",
+  "baseline": 293
+ },
+ "cookie-45": {
+  "font": "cookie",
+  "text": "Ta",
+  "baseline": 308
+ },
+ "cookie-46": {
+  "font": "cookie",
+  "text": "Ua",
+  "baseline": 293
+ },
+ "cookie-47": {
+  "font": "cookie",
+  "text": "Va",
+  "baseline": 353
+ },
+ "cookie-48": {
+  "font": "cookie",
+  "text": "Wa",
+  "baseline": 316
+ },
+ "cookie-49": {
+  "font": "cookie",
+  "text": "Xa",
+  "baseline": 301
+ },
+ "cookie-50": {
+  "font": "cookie",
+  "text": "Ya",
+  "baseline": 301
+ },
+ "cookie-51": {
+  "font": "cookie",
+  "text": "Za",
+  "baseline": 308
+ },
+ "cookie-52": {
+  "font": "cookie",
+  "text": "Äa",
+  "baseline": 353
+ },
+ "cookie-53": {
+  "font": "cookie",
+  "text": "Öa",
+  "baseline": 368
+ },
+ "cookie-54": {
+  "font": "cookie",
+  "text": "Üa",
+  "baseline": 353
+ }
+}

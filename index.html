@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shapesmith</title>
+  </head>
+  <body>
+    <header id="topbar" class="topbar">
+      <a class="brand" href="#/" title="Zur Startseite">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.2"/><circle cx="14.5" cy="8.5" r="1"/><circle cx="13" cy="14.5" r="1.3"/></svg>
+        shapesmith
+      </a>
+      <span id="top-title" class="crumb"></span>
+      <span class="grow"></span>
+      <div class="proj-acts">
+        <button type="button" id="proj-save" class="ghost" title="Als Projektdatei speichern, um später weiterzumachen" hidden>Speichern</button>
+        <button type="button" id="settings-open" class="ghost icon" title="Einstellungen" aria-label="Einstellungen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      </div>
+    </header>
+
+    <div id="home" class="home" hidden>
+      <div class="home-head">
+        <h1>Was möchtest du machen?</h1>
+        <button type="button" id="proj-open" class="ghost" title="Eine .shapesmith.json öffnen – oder die Datei auf die Seite ziehen">Projekt öffnen …</button>
+        <input type="file" id="proj-file" accept=".json,application/json" hidden />
+      </div>
+      <p id="proj-error" class="proj-error" hidden></p>
+      <div id="home-groups"></div>
+    </div>
+
+    <div id="app" class="tool" hidden>
+      <aside id="side" class="side">
+
+        <section class="ed-sec source" id="source" hidden>
+          <img id="thumb" alt="Aktuelles Motiv" />
+          <div class="source-actions">
+            <button id="change-image" type="button">Anderes Bild …</button>
+            <button id="edit-image" type="button" title="Zuschneiden, drehen, Farben entfernen, invertieren">Bearbeiten …</button>
+            <small id="source-note" hidden>Mit Bearbeitung</small>
+          </div>
+        </section>
+
+        <section class="ed-sec basics">
+          <div class="ed-head">Teil</div>
+          <div class="lt-row stack">
+            <span class="seg2" id="type" role="group" aria-label="Was soll entstehen?">
+              <button type="button" data-v="cutter">Ausstecher</button>
+              <button type="button" data-v="stamp">Stempel</button>
+              <button type="button" data-v="cutterStamp" title="Ausstecher + Stempel">Beides</button>
+            </span>
+          </div>
+          <label class="lt-row" title="Längste Seite">
+            <span class="lbl">Größe</span>
+            <span class="num"><input id="size" type="number" min="10" max="300" step="1" /><span class="unit">mm</span></span>
+          </label>
+          <small id="size-hint" class="hint"></small>
+          <div id="dough-field" class="lt-rows">
+            <label class="lt-row">
+              <span class="lbl">Teigdicke</span>
+              <span class="num"><input id="dough" type="number" min="2" max="12" step="0.5" /><span class="unit">mm</span></span>
+            </label>
+            <small id="dough-hint" class="hint"></small>
+          </div>
+          <div id="relief-field" class="lt-rows" hidden>
+            <label class="lt-row">
+              <span class="lbl">Prägetiefe</span>
+              <span class="num"><input id="relief" type="number" min="1" max="3" step="0.1" /><span class="unit">mm</span></span>
+            </label>
+            <small id="relief-hint" class="hint"></small>
+          </div>
+        </section>
+
+        <details class="ed-sec fine">
+          <summary class="ed-head">Gestaltung <span id="changed-count" class="badge" hidden></span></summary>
+          <div id="controls" class="controls"></div>
+          <button id="reset" type="button" class="link">Gestaltung zurücksetzen</button>
+        </details>
+        <button id="test-print" type="button" class="link testprint" title="Kalibrierstempel: was dein Teig nach dem Backen noch zeigt">Testdruck …</button>
+      </aside>
+
+      <main id="main" class="main">
+        <div id="stage" class="stage" data-mode="keks">
+          <div id="view" class="view3d"></div>
+          <figure id="keks" class="preview2d">
+            <canvas id="preview"></canvas>
+          </figure>
+          <div id="legend" class="legend">
+            <span class="lg" data-k="blade"><span class="k k-blade"></span>Schnittkante</span>
+            <span class="lg" data-k="detail"><span class="k k-detail"></span>Innenkontur</span>
+            <span class="lg" data-k="bar"><span class="k k-bar"></span>Steg</span>
+            <span class="lg" data-k="merged"><span class="k k-merged"></span>gefüllt</span>
+            <span class="lg" data-k="thin"><span class="k k-thin"></span>Problem: zu dünn / lose / entfernt</span>
+          </div>
+          <div class="toolbar">
+            <div class="seg2" id="view-mode">
+              <button type="button" data-v="keks" title="So sieht der Keks aus">Keks</button>
+              <button type="button" data-v="3d" title="Die druckbaren Teile">3D</button>
+            </div>
+            <button id="edit-bars" type="button" hidden>Stege bearbeiten</button>
+          </div>
+          <div id="busy" class="busy" hidden>berechne …</div>
+        </div>
+        <section id="start">
+          <button id="start-close" type="button" class="close" title="Schließen (Esc)" hidden>×</button>
+          <label class="drop">
+            <input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml" />
+            <span class="drop-title">Bild hierher ziehen oder einfügen</span>
+            <span class="drop-button">Bild auswählen …</span>
+          </label>
+          <div class="alt">
+            <div id="start-error" class="start-error" role="alert" hidden></div>
+            <div id="start-images"></div>
+            <details class="text-motif">
+              <summary>Text als Motiv</summary>
+              <div class="fields">
+                <textarea id="text" rows="2" placeholder="z. B. Mama">Hallo</textarea>
+                <select id="font">
+                  <option value="900|system-ui, sans-serif">Serifenlos fett</option>
+                  <option value="bold|Georgia, serif">Serif fett</option>
+                  <option value="bold|'Brush Script MT', 'Segoe Script', cursive">Schreibschrift</option>
+                </select>
+                <label class="field field-check"><input id="text-outline" type="checkbox" checked /><span>Mit gemeinsamem Umriss (Buchstaben als Prägung)</span></label>
+                <button id="text-go" type="button">Übernehmen</button>
+              </div>
+            </details>
+          </div>
+        </section>
+        <footer id="bar" class="statusbar" hidden>
+          <div id="status" class="status"></div>
+          <div id="downloads" class="downloads"></div>
+        </footer>
+      </main>
+    </div>
+
+    <div id="lt-app" class="tool" hidden>
+      <aside id="lt-add" class="addbar" aria-label="Hinzufügen" hidden></aside>
+      <aside class="side">
+        <div id="lt-editor" class="lt-edit"></div>
+        <button id="lt-test" type="button" class="link testprint" title="Linientest: wie fein dein Drucker druckt, ob der Schlüsselring passt">Testdruck …</button>
+      </aside>
+      <main class="main">
+        <div id="lt-stage" class="stage" data-mode="2d">
+          <div id="lt-view" class="view3d"></div>
+          <figure class="preview2d"><canvas id="lt-preview"></canvas></figure>
+          <div class="legend" id="lt-legend">
+            <span class="lg" data-k="base"><span class="k k-plate"></span>Platte, Öse</span>
+            <span class="lg" data-k="text"><span class="k k-text"></span>Schrift / Linien</span>
+            <span class="lg" data-k="problem"><span class="k k-thin"></span>Problem: lose / zu dünn</span>
+          </div>
+          <div class="toolbar">
+            <div class="seg2" id="lt-mode">
+              <button type="button" data-v="2d">Vorschau</button>
+              <button type="button" data-v="3d">3D</button>
+            </div>
+            <div id="lt-etools" class="etools" hidden></div>
+          </div>
+          <div id="lt-busy" class="busy" hidden>berechne …</div>
+        </div>
+        <footer class="statusbar">
+          <div id="lt-status" class="status"></div>
+          <div id="lt-downloads" class="downloads"></div>
+        </footer>
+      </main>
+    </div>
+    <div id="box-app" class="tool" hidden>
+      <aside id="box-side" class="side"></aside>
+      <main class="main">
+        <div id="box-stage" class="stage" data-mode="2d">
+          <div id="box-view" class="view3d"></div>
+          <figure class="preview2d"><canvas id="box-preview"></canvas></figure>
+          <div class="legend">
+            <span class="lg"><span class="k k-blade"></span>Schnitt</span>
+            <span class="lg"><span class="k k-detail"></span>Gravur</span>
+          </div>
+          <div class="toolbar">
+            <div class="seg2" id="box-mode">
+              <button type="button" data-v="2d" title="Die Teile auf der Platte, wie sie geschnitten werden">Zuschnitt</button>
+              <button type="button" data-v="3d" title="Die fertige Schachtel">3D</button>
+            </div>
+            <label id="box-explode" class="field-check chip" hidden><input type="checkbox" /><span>auseinander</span></label>
+          </div>
+          <div id="box-busy" class="busy" hidden>berechne …</div>
+        </div>
+        <footer class="statusbar">
+          <div id="box-status" class="status"></div>
+          <div id="box-downloads" class="downloads"></div>
+        </footer>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <dialog id="settings-dlg">
+      <div class="settings">
+        <div class="settings-head"><b>Einstellungen</b><button type="button" id="settings-close" class="link" title="Schließen (Esc)">×</button></div>
+        <div class="field">
+          <span class="lbl">Arbeitsfläche (Druckbett)</span>
+          <span class="num"><input id="ws-width" type="number" min="50" max="2000" step="1" aria-label="Breite der Arbeitsfläche" /><span class="unit">×</span><input id="ws-depth" type="number" min="50" max="2000" step="1" aria-label="Tiefe der Arbeitsfläche" /><span class="unit">mm</span></span>
+          <small>Für Größenwarnungen und das 3D-Raster.</small>
+        </div>
+        <div class="field">
+          <span class="lbl">Materialkosten</span>
+          <span class="num"><input id="cost-fil" type="number" min="0" max="10000" step="1" aria-label="Filament in Euro je kg" /><span class="unit">€ / kg Filament</span></span>
+          <span class="num"><input id="cost-sheet" type="number" min="0" max="10000" step="0.1" aria-label="Laserplatte in Euro" /><span class="unit">€ / Laserplatte</span></span>
+        </div>
+        <form class="field kramuri-setup" id="kr-form">
+          <span class="lbl">Kramuri <span class="unit">(optional)</span></span>
+          <input id="kr-url" type="url" placeholder="http://localhost:8080" aria-label="Adresse von Kramuri" autocomplete="off" />
+          <input id="kr-token" type="password" placeholder="API-Token" aria-label="API-Token von Kramuri" autocomplete="off" />
+          <span class="kr-actions"><button type="submit">Verbinden</button><button type="button" id="kr-remove" class="link">entfernen</button></span>
+          <small id="kr-status">Token: Kramuri → Einstellungen → Externe Tools</small>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>

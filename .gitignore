@@ -1,0 +1,14 @@
+node_modules/
+dist/
+test-results/
+.vite/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
