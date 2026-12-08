@@ -1,56 +1,71 @@
-# shapesmith
+<h1 align="center">
+  <img src="docs/images/logo.svg" alt="" height="56"><br>
+  shapesmith
+</h1>
 
-A browser tool for makers that turns images and text into printable parts: cookie cutters and stamps, key tags, lettering, signs, stencils and stand-ups, and bottle caps (STL/3MF), as well as laser-cut boxes, envelopes and card holders (SVG). Everything runs client-side; the build is a single self-contained HTML file that also works offline from `file://`.
+<p align="center"><b>Turn a name, a logo or a sketch into a printable part, right in your browser.</b><br>
+Cookie cutters, key tags, signs and stencils for 3D printing, and boxes for the laser cutter.</p>
 
-The user interface and the detailed documentation are in German.
+<p align="center">
+  <a href="https://nyrosmith.github.io/shapesmith/"><b>▶ Open shapesmith</b></a>
+</p>
 
-## Areas
+<p align="center">
+  <a href="https://github.com/nyrosmith/shapesmith/releases"><img src="https://img.shields.io/github/v/release/nyrosmith/shapesmith" alt="Release"></a>
+  <img src="https://img.shields.io/badge/runs%20in-the%20browser-d24a0c" alt="Runs in the browser">
+  <img src="https://img.shields.io/badge/UI-German-555" alt="UI: German">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/nyrosmith/shapesmith" alt="License: MIT"></a>
+</p>
 
-| Area | What it makes |
-|---|---|
-| Cookie cutters & stamps | Cutter, stamp or both from an image or logo: automatic tracing, inner lines as imprint, blade with bevel, wall-thickness check |
-| Editor | Key tags, lettering, signs, stencils and stand-ups from text, shapes, images and QR codes; every element has one effect (plate, raised, engraved, through) |
-| Bottle cap | Insect cover that clips onto a beer bottle (lid, hinge and clip ring printed in place); text or logo on the lid as a separate part for a second colour |
-| Special templates | Articulated name keychain, letter tiles |
-| Laser | Boxes with finger joints, flex walls (heart, round), lids and hinges, dividers, sliding lids, drawer and roll-top boxes; layered envelopes and card holders; parts from the editor as SVG |
+![Start page: pick what you want to make](docs/images/home.png)
 
-Further features: series from a list of names, filament and material cost estimate, projects saved as a single self-contained file (`<name>.shapesmith.json`), non-destructive image editing (rotate, crop, remove colours, invert), calibration test pieces, optional upload to a [Kramuri](https://github.com/nyrosmith/kramuri) instance.
+## What is it?
 
-Every 3D result is built with manifold-3d, written as STL, parsed again and checked (closed edges, positive volume, expected number of shells) before it can be downloaded.
+Many small maker projects start with "I just need a…": a cookie cutter in the shape of a logo, a key tag with a name on it, a sign for the workshop, a box that fits a gift card. Modelling these in CAD takes far longer than printing them. **shapesmith** turns them into a few clicks: pick a template, type a name or drop in an image, adjust the size and download a ready-to-slice file.
 
-## Usage
+**Who is it for?** Hobbyists with a 3D printer or a laser cutter who want quick, good-looking results without learning CAD. Nothing to install and no account: everything is computed in your browser, and no file ever leaves your machine.
 
-Build once and open `dist/index.html` in a browser, or run the dev server:
+> The user interface is in German.
 
-```bash
-npm install
-npm run dev          # Vite dev server
-npm run build        # dist/index.html (single file)
-```
+## Highlights
 
-## Development
+- **Cookie cutters and stamps** from any image or logo: automatic tracing, imprinted inner lines, a bevelled blade and a wall-thickness check.
+- **Editor for key tags, lettering, signs, stencils and stand-ups**, built from text, shapes, images and QR codes. Every element is raised, engraved or cut through.
+- **Laser-cut boxes** with finger joints, hinges, sliding lids, drawers, compartments and flex walls, plus envelopes and card holders, exported as SVG.
+- **Specials:** an insect-proof bottle cap that clips onto a beer bottle, articulated name keychains and letter tiles.
+- **Checked before you print:** every 3D part is validated (closed mesh, positive volume, no loose pieces) before it can be downloaded.
+- **Practical extras:** a series of tags from a list of names, filament and material cost estimates, calibration test pieces, and projects saved as a single file.
 
-```bash
-npm run typecheck    # tsc (strict)
-npm test             # vitest; SEED=7 FUZZ=150 npm test for more random cases
-npm run check:matrix # browser check of fonts × names × variants (needs: npx playwright install chromium)
-npm run calibration  # rebuilds the calibration pieces in src/assets/calibration
-```
+| Name tag editor | Cookie cutter | Laser-cut box |
+|---|---|---|
+| ![Editor with a name tag](docs/images/editor-name-tag.png) | ![Cookie cutter in 3D](docs/images/cookie-cutter-3d.png) | ![Box with hinged lid in 3D](docs/images/laser-box-3d.png) |
 
-`npm run calibration` needs Python 3 with Pillow, fontTools and brotli, and the Ubuntu Medium font for the stamp layout (`scripts/calibration/layout.py`).
+## Getting started
 
-Detailed behaviour of every area, constants and test coverage (German): [docs/reference.md](docs/reference.md).
+1. Open **[nyrosmith.github.io/shapesmith](https://nyrosmith.github.io/shapesmith/)**.
+2. Choose an area (tags & lettering, cookie cutters, bottle cap, laser) and a template.
+3. Type your text or drop in an image and adjust the size.
+4. Click **Herunterladen** (download) to get a 3MF/STL for your slicer or an SVG for the laser.
 
-## Known limitations
+**Offline use:** shapesmith is a single, self-contained HTML file. Save the page with `Ctrl+S` as *Webpage, HTML only* (or build it yourself, see [Development](docs/development.md)) and open the saved file in your browser any time, no internet needed.
 
-- A computation takes about 0.5–3 s depending on the motif.
-- Photos trace poorly; the vectorisation is threshold-based. Clear line drawings and silhouettes work best.
-- Thresholds for baking (smallest detail, thinnest line) are estimates; the calibration pieces are meant to measure them.
-- The bottle cap body has not been test-printed yet, and whether its 3MF opens as one object with two parts depends on the slicer.
-- Sending to Kramuri from an HTTPS page only works with `http://localhost`, since browsers block plain-HTTP requests from HTTPS pages.
+## Documentation
+
+- [Reference](docs/reference.md): every area and option in detail, calibration, known limits
+- [Development](docs/development.md): build, tests, architecture
+
+## Status
+
+Version 1.0. A computation takes 0.5–3 s depending on the motif. Clear line drawings and silhouettes trace best; photos work poorly. Feedback and bug reports are welcome in [Issues](https://github.com/nyrosmith/shapesmith/issues).
+
+## Related projects
+
+shapesmith is part of a small set of tools for makers:
+
+- [Kramuri](https://github.com/nyrosmith/kramuri): a self-hosted library for your maker files. shapesmith can send finished parts straight to it.
+- [snaptrace](https://github.com/nyrosmith/snaptrace): photograph a part and get a to-scale contour
+- [Nyro UI](https://github.com/nyrosmith/freecad-nyroui): a modern, switchable interface for FreeCAD
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
-
-Bundled fonts keep their own licenses (SIL Open Font License 1.1, Apache License 2.0), see [src/assets/fonts/LICENSE.md](src/assets/fonts/LICENSE.md). Runtime libraries: three.js (MIT), manifold-3d (Apache-2.0), fflate (MIT), qrcode-generator (MIT).
+MIT, see [LICENSE](LICENSE). Bundled fonts keep their own licenses (SIL Open Font License 1.1, Apache License 2.0), see [src/assets/fonts/LICENSE.md](src/assets/fonts/LICENSE.md). Runtime libraries: three.js (MIT), manifold-3d (Apache-2.0), fflate (MIT), qrcode-generator (MIT).

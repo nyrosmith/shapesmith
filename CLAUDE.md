@@ -4,7 +4,7 @@ Browser-only tool (Vite + TypeScript, no framework) that turns images/text into 
 
 ## Docs
 - `README.md` – overview (English).
-- `docs/reference.md` – detailed behaviour of every area, constants, test coverage (German, like the UI). Long; grep it, don't read it whole. Keep it in sync when behaviour changes.
+- `docs/reference.md` – detailed behaviour of every area, constants, test coverage (English; German UI labels quoted). Build, tests and architecture: `docs/development.md`. Long; grep it, don't read it whole. Keep it in sync when behaviour changes.
 - `IDEAS.md` – open ideas and known issues.
 
 ## Commands
@@ -60,7 +60,7 @@ index.html          static DOM for all tools (ids referenced from TS)
 - Projects: one self-contained file with own images and fonts embedded; built-in ones referenced by id. No migration of older formats while there are no users; the version number is enough.
 
 ## Conventions
-- Code, identifiers, comments: English. UI strings and `docs/reference.md`: German. Filenames for downloads ASCII only (ä → ae).
+- Code, identifiers, comments: English. UI strings: German. Docs: English. Filenames for downloads ASCII only (ä → ae).
 - Comment style: short `//` or `/** */` explaining *why*; match existing density.
 - Persisted keys are versioned (`shapesmith.params.v5`, `shapesmith.imageEdits.v2`, project format version 1) – bump + migrate/discard when shape changes.
 - Preview colours: one colour per meaning, orange reserved for controls (`docs/reference.md` "Farben der Vorschau").
